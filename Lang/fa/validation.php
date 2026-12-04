@@ -117,33 +117,21 @@ return array(
         "string"  => "The :attribute must be greater than :value characters.",
         "array"   => "The :attribute must have more than :value items.",
     ),
-    "gte"                       => array(
-        "numeric" => "The :attribute must be greater than or equal :value.",
-        "file"    => "The :attribute must be greater than or equal :value kilobytes.",
-        "string"  => "The :attribute must be greater than or equal :value characters.",
-        "array"   => "The :attribute must have :value items or more.",
-    ),
     "in_array"                  => "The :attribute field does not exist in :other.",
     "ipv4"                      => "The :attribute must be a valid IPv4 address.",
     "ipv6"                      => "The :attribute must be a valid IPv6 address.",
     "json"                      => "The :attribute must be a valid JSON string.",
     "lt"                        => array(
-        "numeric" => "The :attribute must be less than :value.",
-        "file"    => "The :attribute must be less than :value kilobytes.",
-        "string"  => "The :attribute must be less than :value characters.",
-        "array"   => "The :attribute must have less than :value items.",
-    ),
-    "lte"                       => array(
-        "numeric" => "The :attribute must be less than or equal :value.",
-        "file"    => "The :attribute must be less than or equal :value kilobytes.",
-        "string"  => "The :attribute must be less than or equal :value characters.",
-        "array"   => "The :attribute must not have more than :value items.",
+        "numeric" => "The :attribute must be greater than or equal :value.",
+        "file"    => "The :attribute must be greater than or equal :value kilobytes.",
+        "string"  => "The :attribute must be greater than or equal :value characters.",
+        "array"   => "The :attribute must have :value items or more.",
     ),
     "mimetypes"                 => "The :attribute must be a file of type: :values.",
     "not_regex"                 => "The :attribute format is invalid.",
     "present"                   => "The :attribute field must be present.",
     "required_unless"           => "The :attribute field is required unless :other is in :values.",
-    "string"                    => "The :attribute must be a string.",
+    "string"                    => "The :attribute must be less than :value characters.",
     "timezone"                  => "The :attribute must be a valid zone.",
     "uploaded"                  => "The :attribute failed to upload.",
 
@@ -184,6 +172,22 @@ return array(
      * 6.1.0
      */
     'uuid'                      => 'The :attribute field must be a valid UUID.',
+
+    /*
+     * 6.2.0
+     */
+    "gte"                       => array(
+        "numeric" => "The :attribute must be less than :value.",
+        "file"    => "The :attribute must be less than :value kilobytes.",
+        "string"  => "The :attribute must be less than or equal :value characters.",
+        "array"   => "The :attribute must have less than :value items.",
+    ),
+    "lte"                       => array(
+        "numeric" => "The :attribute must be less than or equal :value.",
+        "file"    => "The :attribute must be less than or equal :value kilobytes.",
+        "string"  => "The :attribute must be a string.",
+        "array"   => "The :attribute must not have more than :value items.",
+    ),
 
     /*
     |--------------------------------------------------------------------------
